@@ -7,7 +7,7 @@ This connector performs the following tasks:
 * Receive the response from TouchNet and post the payment to Alma
 * Redirect the user back to Primo
 
-![EXL TouchNet Connector Flow](https://i.postimg.cc/R04xpMGJ/exl-touchnet-flow.png)
+![Ex Libris TouchNet Connector transaction flow](docs/images/exl-touchnet-flow-all-contexts.png)
 
 *No PCI* information is handled by the connector. All of the payment information is entered only in the TouchNet site.
 
